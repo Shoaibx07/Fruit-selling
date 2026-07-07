@@ -1,0 +1,21 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+@theme {
+  --color-primary: #F8FAFC;
+  --color-secondary: #111827;
+  --color-text-b:#111827;
+  --color-text-d:#F9FAFB;
+  --color-p-text-b:#6B7280;
+  --color-p-text-d:#9CA3AF;
+  --color-b-green:#22C55E;
+  --color-d-green:#4ADE80;
+  --color-b-yellow:#FACC15;
+  --color-d-yellow:#FBBF24;
+  --color-b-red:#FF6B35;
+  --color-d-red:#FB923C;
+  --color-b-border:#E5E7EB;
+  --color-d-border:#374151;
+}
+@theme {
+  --animate-spin-slow: spin 8s linear infinite;
+}
