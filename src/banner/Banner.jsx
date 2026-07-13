@@ -1,8 +1,8 @@
 import React from 'react'
-import apple from "../assets/types/apple.png"
-import orange from "../assets/types/orange.png"
-import avacado from "../assets/types/avacado.png"
-import cherry from "../assets/types/cherry.png"
+import apple from "../assets/types/apple.webp"
+import orange from "../assets/types/orange.webp"
+import avacado from "../assets/types/avacado.webp"
+import cherry from "../assets/types/cherry.webp"
 
 const bannerdata=[
     {

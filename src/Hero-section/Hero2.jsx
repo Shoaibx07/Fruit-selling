@@ -1,5 +1,5 @@
 import React from 'react'
-import Img2 from "../assets/hero/hero2.png"
+import Img2 from "../assets/hero/hero2.webp"
 import Button from '../Shared/Button'
 
 const Hero2 = () => {

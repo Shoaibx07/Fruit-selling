@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react'
-import bright from '../assets/darkmode/bright.png';
-import dark from '../assets/darkmode/dark.png';
+import bright from '../assets/darkmode/bright.webp';
+import dark from '../assets/darkmode/dark.webp';
 const Darkmode = () => {
     const [theme, settheme] = useState(localStorage.getItem("theme") ? localStorage.getItem("theme") : "bright");
     //acess to html element
